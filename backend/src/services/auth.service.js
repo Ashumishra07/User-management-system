@@ -1,3 +1,5 @@
+
+// Authentication service using JWT
 const bcrypt = require('bcryptjs');
 const jwt = require('jsonwebtoken');
 const User = require('../models/User');
