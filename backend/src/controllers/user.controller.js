@@ -1,5 +1,6 @@
 const User = require('../models/User');
 const bcrypt = require('bcryptjs');
+// User and Admin management controller
 
 
 // Get logged-in user profile
