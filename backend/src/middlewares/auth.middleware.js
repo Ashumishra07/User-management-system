@@ -1,4 +1,5 @@
 const jwt = require('jsonwebtoken');
+// JWT authentication middleware
 
 module.exports = (req, res, next) => {
   const authHeader = req.headers.authorization;
