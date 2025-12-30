@@ -1,4 +1,5 @@
 import { BrowserRouter, Routes, Route } from 'react-router-dom';
+// Application routes and role-based navigation
 
 import Login from './pages/Login';
 import Signup from './pages/Signup';
